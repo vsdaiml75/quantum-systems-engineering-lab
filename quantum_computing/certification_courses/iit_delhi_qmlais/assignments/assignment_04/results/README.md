@@ -29,3 +29,12 @@ The input was |11⟩, with the first qubit treated as the control and the second
 Qiskit displays two-qubit states in the order |q₁q₀⟩. To preserve the question’s convention that the left-hand qubit is the control, q₁ was used as the control and q₀ as the target. Both qubits were first changed from 0 to 1 using Pauli-X gates, preparing |11⟩, after which CNOT was applied from q₁ to q₀.
 
 The prepared input was printed as `{'11': (1+0j)}`, and the observed final state was `{'10': (1+0j)}`. The observed state matched the prediction, and the statevector verification returned `True`.
+
+## Question 5 — Predict the histogram for two independent Hadamards
+
+The circuit applied one Hadamard gate independently to each qubit. As predicted, the resulting state contained equal amplitudes for all four computational-basis states.
+
+The exact probability calculation assigned a probability of 0.25 to each of `00`, `01`, `10`, and `11`, and the programmatic verification returned `True`. The sampled histogram (refer to q05_two_independent_hadamards_histogram.png in results folder )contains four approximately equal-height bars. Minor differences between the sampled counts are expected statistical variations and
+do not contradict the uniform theoretical distribution.
+
+This confirms that two independently Hadamard-transformed qubits produce a uniform product-state distribution rather than an entangled state.
