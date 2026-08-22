@@ -38,3 +38,11 @@ The exact probability calculation assigned a probability of 0.25 to each of `00`
 do not contradict the uniform theoretical distribution.
 
 This confirms that two independently Hadamard-transformed qubits produce a uniform product-state distribution rather than an entangled state.
+
+## Question 6 — Constructing SWAP from CNOT Gates
+
+The circuit was constructed using three CNOT gates with alternating control and target directions. Its calculated unitary matrix was compared with the expected SWAP matrix.
+
+The two matrices matched exactly within numerical tolerance. The gate inspection returned `['cx', 'cx', 'cx']`, confirming that the circuit used exactly three CNOT gates and did not contain a `swap` operation.
+
+The result confirms that the three-CNOT construction exchanges the states of the two qubits and is therefore exactly equivalent to a SWAP gate.
